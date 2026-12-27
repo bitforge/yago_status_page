@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 744,
-    "timeDay": 636,
-    "timeWeek": 818,
-    "timeMonth": 855,
-    "timeYear": 785,
+    "timeDay": 804,
+    "timeWeek": 831,
+    "timeMonth": 848,
+    "timeYear": 786,
     "dailyMinutesDown": {
       "2026-02-10": 56,
       "2026-08-15": 19
@@ -26,16 +26,16 @@
     "icon": "https://raw.githubusercontent.com/bitforge/yago_status_page/master/assets/yago-parrot-circle.svg",
     "slug": "yago-app",
     "status": "up",
-    "uptime": "99.93%",
+    "uptime": "99.94%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 291,
-    "timeDay": 257,
-    "timeWeek": 357,
-    "timeMonth": 362,
-    "timeYear": 296,
+    "time": 292,
+    "timeDay": 346,
+    "timeWeek": 367,
+    "timeMonth": 359,
+    "timeYear": 297,
     "dailyMinutesDown": {
       "2026-02-10": 76,
       "2026-08-15": 18
@@ -53,10 +53,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 572,
-    "timeDay": 497,
-    "timeWeek": 598,
-    "timeMonth": 633,
-    "timeYear": 598,
+    "timeDay": 610,
+    "timeWeek": 610,
+    "timeMonth": 629,
+    "timeYear": 599,
     "dailyMinutesDown": {
       "2026-08-15": 18
     }
